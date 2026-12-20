@@ -30,9 +30,9 @@ Hello
 <!-- ACTIVITY:START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=832904ce" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=16f36285" />
-    <img src="./assets/activity-light.svg?v=16f36285" alt="GitHub Activity Overview" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=0aaddbd3" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=0346ef78" />
+    <img src="./assets/activity-light.svg?v=0346ef78" alt="GitHub Activity Overview" width="100%" />
   </picture>
 </p>
 <!-- ACTIVITY:END -->
@@ -40,9 +40,9 @@ Hello
 <!-- SNAKE:START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=8c7148de" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=7d1fe596" />
-    <img src="./assets/snake-light.svg?v=7d1fe596" alt="Contribution Snake Animation" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=ffd5d2a0" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=539d0921" />
+    <img src="./assets/snake-light.svg?v=539d0921" alt="Contribution Snake Animation" width="100%" />
   </picture>
 </p>
 <!-- SNAKE:END -->
