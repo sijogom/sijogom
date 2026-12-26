@@ -40,9 +40,9 @@ Hello
 <!-- SNAKE:START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=0663c7c4" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=037132dd" />
-    <img src="./assets/snake-light.svg?v=037132dd" alt="Contribution Snake Animation" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=52fe4adb" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=aa6e3f44" />
+    <img src="./assets/snake-light.svg?v=aa6e3f44" alt="Contribution Snake Animation" width="100%" />
   </picture>
 </p>
 <!-- SNAKE:END -->
